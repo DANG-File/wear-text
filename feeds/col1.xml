@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>测试</title>
+<link>https://github.com/DANG-File/wear-text</link>
+<description>测试 · 腕读文字站</description>
+<lastBuildDate>Thu, 17 Dec 2026 09:50:56 GMT</lastBuildDate>
+<item>
+<title>我</title>
+<link>https://github.com/DANG-File/wear-text</link>
+<guid isPermaLink="false">mxrdo080sib2ct</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+<description><![CDATA[这是一个测试，我想测试它在手表上是否能够真正地显示出来这是因为把 \sin x 在 x=0 处做泰勒展开，取到三阶项后得到的。
+
+1. 先回忆等价无穷小的定义
+
+当 x\to0 时，\alpha\sim\beta 的意思是：
+
+\lim_{x\to0}\frac{\alpha}{\beta}=1.
+
+2. 写出 \sin x 的泰勒展开
+
+\sin x=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\cdots
+=x-\frac{x^3}{6}+o(x^3)
+
+其中 3!=6。
+
+两边减去 x：
+
+\sin x-x=-\frac{x^3}{6}+o(x^3)
+
+于是
+
+\lim_{x\to0}\frac{\sin x-x}{-\frac{x^3}{6}}
+=\lim_{x\to0}\frac{-\frac{x^3}{6}+o(x^3)}{-\frac{x^3}{6}}
+=1.
+
+所以按定义：
+
+\boxed{\sin x-x\sim -\frac{x^3}{6}\quad(x\to0)}
+
+3. 用洛必达也能验证
+
+\lim_{x\to0}\frac{\sin x-x}{x^3}
+\xlongequal{\text{洛必达}}
+\lim_{x\to0}\frac{\cos x-1}{3x^2}.
+
+而 \cos x-1\sim -\dfrac{x^2}{2}，所以
+
+\lim_{x\to0}\frac{\cos x-1}{3x^2}
+=\lim_{x\to0}\frac{-\frac{x^2}{2}}{3x^2}
+=-\frac16.
+
+因此
+
+\sin x-x\sim -\frac{x^3}{6}.
+
+4. 为什么不能直接写 \sin x-x=0？
+
+因为当 x\to0 时，虽然 \sin x\sim x，但这里是在做减法，一阶项 x 抵消了，真正起作用的是下一阶的三次项：
+
+\sin x=x-\frac{x^3}{6}+\cdots
+
+所以差值的“主部”是 -\frac{x^3}{6}。
+
+记住常见结论：
+
+\boxed{\sin x-x\sim -\frac{x^3}{6}}
+
+\boxed{x-\sin x\sim \frac{x^3}{6}}
+
+\boxed{\tan x-x\sim \frac{x^3}{3}}
+
+\boxed{\arcsin x-x\sim \frac{x^3}{6}}
+
+这些在求极限时非常常用。]]></description>
+<content:encoded><![CDATA[这是一个测试，我想测试它在手表上是否能够真正地显示出来这是因为把 \sin x 在 x=0 处做泰勒展开，取到三阶项后得到的。<br/><br/>1. 先回忆等价无穷小的定义<br/><br/>当 x\to0 时，\alpha\sim\beta 的意思是：<br/><br/>\lim_{x\to0}\frac{\alpha}{\beta}=1.<br/><br/>2. 写出 \sin x 的泰勒展开<br/><br/>\sin x=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\cdots<br/>=x-\frac{x^3}{6}+o(x^3)<br/><br/>其中 3!=6。<br/><br/>两边减去 x：<br/><br/>\sin x-x=-\frac{x^3}{6}+o(x^3)<br/><br/>于是<br/><br/>\lim_{x\to0}\frac{\sin x-x}{-\frac{x^3}{6}}<br/>=\lim_{x\to0}\frac{-\frac{x^3}{6}+o(x^3)}{-\frac{x^3}{6}}<br/>=1.<br/><br/>所以按定义：<br/><br/>\boxed{\sin x-x\sim -\frac{x^3}{6}\quad(x\to0)}<br/><br/>3. 用洛必达也能验证<br/><br/>\lim_{x\to0}\frac{\sin x-x}{x^3}<br/>\xlongequal{\text{洛必达}}<br/>\lim_{x\to0}\frac{\cos x-1}{3x^2}.<br/><br/>而 \cos x-1\sim -\dfrac{x^2}{2}，所以<br/><br/>\lim_{x\to0}\frac{\cos x-1}{3x^2}<br/>=\lim_{x\to0}\frac{-\frac{x^2}{2}}{3x^2}<br/>=-\frac16.<br/><br/>因此<br/><br/>\sin x-x\sim -\frac{x^3}{6}.<br/><br/>4. 为什么不能直接写 \sin x-x=0？<br/><br/>因为当 x\to0 时，虽然 \sin x\sim x，但这里是在做减法，一阶项 x 抵消了，真正起作用的是下一阶的三次项：<br/><br/>\sin x=x-\frac{x^3}{6}+\cdots<br/><br/>所以差值的“主部”是 -\frac{x^3}{6}。<br/><br/>记住常见结论：<br/><br/>\boxed{\sin x-x\sim -\frac{x^3}{6}}<br/><br/>\boxed{x-\sin x\sim \frac{x^3}{6}}<br/><br/>\boxed{\tan x-x\sim \frac{x^3}{3}}<br/><br/>\boxed{\arcsin x-x\sim \frac{x^3}{6}}<br/><br/>这些在求极限时非常常用。]]></content:encoded>
+</item>
+</channel>
+</rss>
