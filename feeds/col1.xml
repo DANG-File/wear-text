@@ -4,7 +4,7 @@
 <title>精选</title>
 <link>https://github.com/DANG-File/wear-text</link>
 <description>精选 · 腕读文字站</description>
-<lastBuildDate>Tue, 22 Dec 2026 14:50:42 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 14:51:15 GMT</lastBuildDate>
 <item>
 <title>1-4</title>
 <link>https://github.com/DANG-File/wear-text</link>
@@ -114,12 +114,18 @@ Transformer 模型具有三大优势：
 <content:encoded><![CDATA[13.什么是机器学习？它与人工智能、深度学习的关系是什么？<br/>答案：汤姆·米切尔（Tom Mitchell）给出的经典定义：如果一个计算机程序在任务T上的性能，按照性能衡量标准P来衡量，会随着经验E的积累而提高，那么就说这个计算机程序能从经验E中学习，以完成某项任务T，并达到一定的性能衡量标准P。<br/>三者呈现逐层包含的层级关系——“人工智能”包含“机器学习”包含“深度学习”。<br/>机器学习是实现人工智能的核心子集与关键技术手段，是支撑人工智能落地的核心内层模块。<br/>在机器学习的范畴之内，又包含深度学习分支：深度学习依托多层神经网络结构，是机器学习进一步发展、优化后的进阶技术，也是当下实现复杂人工智能任务的主流方法。<br/>14.CNN与RNN分别针对不同的数据特点设计了相应结构。说明：<br/>（1）CNN为何适合图像，局部连接与权值共享的作用；<br/>答案（1）：卷积神经网络是一种以卷积运算为核心的前馈深度神经网络，能够通过多层卷积结构自动学习数据的层次化特征表示，特别适合处理图像等具有空间结构的数据。<br/>（1）局部感受野：卷积核每次只覆盖局部区域（如 3×3、5×5 像素块），并提取该区域特征。<br/>（3）权值共享：同一卷积核（同一组参数）在输入图像的不同位置重复使用，大幅减少参数数量。<br/>（2）关键优势：通过局部连接与权重共享，大幅削减参数量，赋予模型“平移不变性”，高效检测边缘与纹理。<br/>（2）RNN为何适合序列，隐藏状态的作用。<br/>答案（2）：循环神经网络（RNN）是一类专门处理序列数据的深度学习模型，其核心思想是通过隐状态（Hidden State）在时间维度上保存历史信息，从而捕捉词序与上下文依赖。<br/>在序列的每个时间步使用同一个网络，并将当前时刻的输入数据与上一时刻的处理结果（隐藏状态）共同作为输入进行计算。这种机制相当于为网络引入了“记忆”功能，能在当前的计算中利用过去的上下文信息。]]></content:encoded>
 </item>
 <item>
-<title>无标题</title>
+<title>新</title>
 <link>https://github.com/DANG-File/wear-text</link>
 <guid isPermaLink="false">mxytjm2843rk8n</guid>
 <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-<description><![CDATA[]]></description>
-<content:encoded><![CDATA[]]></content:encoded>
+<description><![CDATA[传统小模型存在三大局限:
+答案:(1)任务适配性差;知识迁移能力弱;扩展性不足
+把一个模型从原始数据训练成可用的助手，通常要经过五个环节:
+答案:(1)数据准备;预训练;监督微调(SFT);基于人类反馈的强化学习(RLHF);评估部署
+CNN适合空间局部结构，局部连接减少连接范围，权值共享减少参数;
+RNN通过隐藏状态传递历史信息；
+]]></description>
+<content:encoded><![CDATA[传统小模型存在三大局限:<br/>答案:(1)任务适配性差;知识迁移能力弱;扩展性不足<br/>把一个模型从原始数据训练成可用的助手，通常要经过五个环节:<br/>答案:(1)数据准备;预训练;监督微调(SFT);基于人类反馈的强化学习(RLHF);评估部署<br/>CNN适合空间局部结构，局部连接减少连接范围，权值共享减少参数;<br/>RNN通过隐藏状态传递历史信息；<br/>]]></content:encoded>
 </item>
 </channel>
 </rss>
